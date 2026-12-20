@@ -1,0 +1,17 @@
+=== Singly-Linked List Demo ===
+List: [1, 2, 3, 4, 5]
+Length: 5
+Is empty: false
+Sum: 15
+Head: 1
+Contains 3: true
+Contains 9: false
+Max: 5
+Even count: 2
+Doubled: [2, 4, 6, 8, 10]
+Odds: [1, 3, 5]
+
+Empty list length: 0
+Empty list is empty: true
+Singleton: [42]
+Singleton sum: 42

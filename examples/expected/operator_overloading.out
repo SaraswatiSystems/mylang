@@ -1,0 +1,33 @@
+=== 2D Vectors ===
+a + b = (4, 6)
+a - b = (2, 2)
+-a = (-3, -4)
+a * 2 = (6, 8)
+magnitude of a = 5
+a dot b = 11
+a == c? true
+a == b? false
+
+=== Complex Numbers ===
+z1 = 3+4i
+z2 = 1-2i
+z1 + z2 = 4+2i
+z1 - z2 = 2+6i
+z1 * z2 = 11-2i
+conj(z1) = 3-4i
+|z1| = 5
+
+=== 2x2 Matrices ===
+m1 = [1 2; 3 4]
+m2 = [5 6; 7 8]
+m1 + m2 = [6 8; 10 12]
+m1 * m2 = [19 22; 43 50]
+det(m1) = -2
+transpose(m1) = [1 3; 2 4]
+m1 * I = [1 2; 3 4]
+
+=== Score Comparison ===
+Alice(95) < Bob(87)? false
+Alice(95) > Bob(87)? true
+Alice(95) == Charlie(95)? true
+Alice(95) >= Bob(87)? true

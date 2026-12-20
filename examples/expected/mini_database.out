@@ -1,0 +1,120 @@
+=== Mini In-Memory Database ===
+
+--- Inserting records ---
+Inserted 8 records.
+
+--- All records ---
++------+----------------------+-----+--------------------------------+
+|   ID | Name                 | Age | Email                          |
++------+----------------------+-----+--------------------------------+
+|    1 | Alice Johnson        |  30 | alice@example.com              |
+|    2 | Bob Smith            |  25 | bob@example.com                |
+|    3 | Charlie Brown        |  35 | charlie@example.com            |
+|    4 | Diana Prince         |  28 | diana@example.com              |
+|    5 | Eve Williams         |  32 | eve@example.com                |
+|    6 | Frank Castle         |  45 | frank@example.com              |
+|    7 | Grace Hopper         |  85 | grace@example.com              |
+|    8 | Hank Pym             |  40 | hank@example.com               |
++------+----------------------+-----+--------------------------------+
+  (8 record(s))
+
+--- Find by ID ---
+  Found: Charlie Brown (age 35)
+  ID 99: not found
+
+--- Find by name ---
+  Found: Diana Prince (id=4, email=diana@example.com)
+
+--- Filter: age > 30 ---
++------+----------------------+-----+--------------------------------+
+|   ID | Name                 | Age | Email                          |
++------+----------------------+-----+--------------------------------+
+|    3 | Charlie Brown        |  35 | charlie@example.com            |
+|    5 | Eve Williams         |  32 | eve@example.com                |
+|    6 | Frank Castle         |  45 | frank@example.com              |
+|    7 | Grace Hopper         |  85 | grace@example.com              |
+|    8 | Hank Pym             |  40 | hank@example.com               |
++------+----------------------+-----+--------------------------------+
+  (5 matching record(s))
+
+--- Filter: name contains 'a' ---
++------+----------------------+-----+--------------------------------+
+|   ID | Name                 | Age | Email                          |
++------+----------------------+-----+--------------------------------+
+|    3 | Charlie Brown        |  35 | charlie@example.com            |
+|    4 | Diana Prince         |  28 | diana@example.com              |
+|    5 | Eve Williams         |  32 | eve@example.com                |
+|    6 | Frank Castle         |  45 | frank@example.com              |
+|    7 | Grace Hopper         |  85 | grace@example.com              |
+|    8 | Hank Pym             |  40 | hank@example.com               |
++------+----------------------+-----+--------------------------------+
+  (6 matching record(s))
+
+--- Filter: age between 25 and 35 ---
++------+----------------------+-----+--------------------------------+
+|   ID | Name                 | Age | Email                          |
++------+----------------------+-----+--------------------------------+
+|    1 | Alice Johnson        |  30 | alice@example.com              |
+|    2 | Bob Smith            |  25 | bob@example.com                |
+|    3 | Charlie Brown        |  35 | charlie@example.com            |
+|    4 | Diana Prince         |  28 | diana@example.com              |
+|    5 | Eve Williams         |  32 | eve@example.com                |
++------+----------------------+-----+--------------------------------+
+  (5 matching record(s))
+
+--- Sorted by age ---
++------+----------------------+-----+--------------------------------+
+|   ID | Name                 | Age | Email                          |
++------+----------------------+-----+--------------------------------+
+|    2 | Bob Smith            |  25 | bob@example.com                |
+|    4 | Diana Prince         |  28 | diana@example.com              |
+|    1 | Alice Johnson        |  30 | alice@example.com              |
+|    5 | Eve Williams         |  32 | eve@example.com                |
+|    3 | Charlie Brown        |  35 | charlie@example.com            |
+|    8 | Hank Pym             |  40 | hank@example.com               |
+|    6 | Frank Castle         |  45 | frank@example.com              |
+|    7 | Grace Hopper         |  85 | grace@example.com              |
++------+----------------------+-----+--------------------------------+
+  (8 matching record(s))
+
+--- Sorted by name ---
++------+----------------------+-----+--------------------------------+
+|   ID | Name                 | Age | Email                          |
++------+----------------------+-----+--------------------------------+
+|    1 | Alice Johnson        |  30 | alice@example.com              |
+|    2 | Bob Smith            |  25 | bob@example.com                |
+|    3 | Charlie Brown        |  35 | charlie@example.com            |
+|    4 | Diana Prince         |  28 | diana@example.com              |
+|    5 | Eve Williams         |  32 | eve@example.com                |
+|    6 | Frank Castle         |  45 | frank@example.com              |
+|    7 | Grace Hopper         |  85 | grace@example.com              |
+|    8 | Hank Pym             |  40 | hank@example.com               |
++------+----------------------+-----+--------------------------------+
+  (8 matching record(s))
+
+--- Update record ID 2 ---
+  Updated: true
+  Now: Robert Smith age=26 email=robert.smith@example.com
+
+--- Delete record ID 6 ---
+  Deleted: true
+  Record count: 7
+
+--- Delete record ID 99 (does not exist) ---
+  Deleted: false
+
+--- Final database state ---
++------+----------------------+-----+--------------------------------+
+|   ID | Name                 | Age | Email                          |
++------+----------------------+-----+--------------------------------+
+|    1 | Alice Johnson        |  30 | alice@example.com              |
+|    2 | Robert Smith         |  26 | robert.smith@example.com       |
+|    3 | Charlie Brown        |  35 | charlie@example.com            |
+|    4 | Diana Prince         |  28 | diana@example.com              |
+|    5 | Eve Williams         |  32 | eve@example.com                |
+|    7 | Grace Hopper         |  85 | grace@example.com              |
+|    8 | Hank Pym             |  40 | hank@example.com               |
++------+----------------------+-----+--------------------------------+
+  (7 record(s))
+
+=== Mini database demo complete ===

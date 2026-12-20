@@ -1,0 +1,32 @@
+=== Error Propagation Demo ===
+
+--- Parsing ---
+parse '42': OK(42)
+parse '-7': OK(-7)
+parse 'abc': ParseError: unexpected character '97' in 'abc'
+parse '': ParseError: empty string
+
+--- Validation ---
+age 25: OK(25)
+age -5: ValidationError: age cannot be negative
+age 200: ValidationError: age 200 is unrealistically high
+name 'Alice': OK(Alice)
+name '': ValidationError: name cannot be empty
+email 'a@b.com': OK(a@b.com)
+email 'invalid': ValidationError: 'invalid' is not a valid email (missing @)
+
+--- Profile Creation (? operator) ---
+Created: Alice (age 30), alice@example.com
+Failed: ParseError: unexpected character '110' in 'not_a_number'
+Failed: ValidationError: name cannot be empty
+Failed: ValidationError: 'no-at-sign' is not a valid email (missing @)
+
+--- Recovery Patterns ---
+Setting (fallback): 100
+Setting (loaded): 42
+From any source: 42
+
+--- Option to Result ---
+user 1: OK(Alice)
+user 2: OK(Bob)
+user 99: NotFound: user with id 99 not found

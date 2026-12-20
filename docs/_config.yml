@@ -1,0 +1,14 @@
+# GitHub Pages configuration. The site is built by GitHub's own Jekyll: no local tools,
+# libraries or CI are needed. Enable it under Settings -> Pages -> Deploy from a branch -> /docs.
+#
+# Look and feel: _layouts/default.html + assets/css/site.css + assets/js/site.js, in the same
+# parchment theme as saraswatisystems.com. The sidebar is _data/nav.yml: add new pages there.
+title: MyLang
+description: Language guide, reference and known limits for the 0.1.0 preview
+release_name: 0.1.0-preview
+company_url: https://saraswatisystems.com
+repo_url: https://github.com/SaraswatiSystems/mylang
+release_url: https://github.com/SaraswatiSystems/mylang/releases/tag/v0.1.0-preview
+markdown: kramdown
+kramdown:
+  input: GFM

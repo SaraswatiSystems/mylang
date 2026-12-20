@@ -1,0 +1,31 @@
+=== Sorting Algorithms in MyLang ===
+
+  Bubble sort    before: [64, 34, 25, 12, 22, 11, 90, 1, 55, 42, 77, 8, 33, 19, 67]
+  Bubble sort    after:  [1, 8, 11, 12, 19, 22, 25, 33, 34, 42, 55, 64, 67, 77, 90]
+  Bubble sort    PASSED (sorted correctly)
+
+  Selection sort before: [64, 34, 25, 12, 22, 11, 90, 1, 55, 42, 77, 8, 33, 19, 67]
+  Selection sort after:  [1, 8, 11, 12, 19, 22, 25, 33, 34, 42, 55, 64, 67, 77, 90]
+  Selection sort PASSED (sorted correctly)
+
+  Insertion sort before: [64, 34, 25, 12, 22, 11, 90, 1, 55, 42, 77, 8, 33, 19, 67]
+  Insertion sort after:  [1, 8, 11, 12, 19, 22, 25, 33, 34, 42, 55, 64, 67, 77, 90]
+  Insertion sort PASSED (sorted correctly)
+
+  Quicksort      before: [64, 34, 25, 12, 22, 11, 90, 1, 55, 42, 77, 8, 33, 19, 67]
+  Quicksort      after:  [1, 8, 11, 12, 19, 22, 25, 33, 34, 42, 55, 64, 67, 77, 90]
+  Quicksort      PASSED (sorted correctly)
+
+  Merge sort     before: [64, 34, 25, 12, 22, 11, 90, 1, 55, 42, 77, 8, 33, 19, 67]
+  Merge sort     after:  [1, 8, 11, 12, 19, 22, 25, 33, 34, 42, 55, 64, 67, 77, 90]
+  Merge sort     PASSED (sorted correctly)
+
+--- Edge cases ---
+  Already sorted: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  Bubble sort on sorted data: is_sorted = true
+  Single element: is_sorted = true
+  Empty vector:   is_sorted = true
+  Reverse sorted: [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+  After quicksort: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+=== All sorting demos complete ===

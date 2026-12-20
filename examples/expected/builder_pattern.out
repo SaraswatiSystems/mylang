@@ -1,0 +1,19 @@
+=== Server Configuration ===
+api.example.com
+443
+1000
+5000
+true
+postgres://prod-db:5432/app
+WARN
+16
+=== Server Configuration ===
+localhost
+8080
+100
+30000
+false
+sqlite://dev.db
+DEBUG
+4
+host is required

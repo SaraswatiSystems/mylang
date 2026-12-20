@@ -1,0 +1,21 @@
+# Sidebar of the docs site, in reading order. url is the built page (wiki/Name.md -> /wiki/Name.html).
+- title: Learn
+  pages:
+    - { title: Getting Started, url: /wiki/Getting-Started.html }
+    - { title: Basics, url: /wiki/Basics.html }
+    - { title: Control Flow, url: /wiki/Control-Flow.html }
+    - { title: Functions, url: /wiki/Functions.html }
+    - { title: Structs, url: /wiki/Structs.html }
+    - { title: Enums and Match, url: /wiki/Enums-and-Match.html }
+    - { title: Traits and Generics, url: /wiki/Traits-and-Generics.html }
+    - { title: Collections, url: /wiki/Collections.html }
+- title: Reference
+  pages:
+    - { title: Built-in Functions, url: /wiki/Built-in-Functions.html }
+    - { title: What Does Not Work Yet, url: /wiki/Limits.html }
+    - { title: Benchmarks, url: /wiki/Benchmarks.html }
+- title: About
+  pages:
+    - { title: Self-hosting, url: /wiki/Self-Hosting.html }
+    - { title: Roadmap, url: /wiki/Roadmap.html }
+    - { title: FAQ, url: /wiki/FAQ.html }

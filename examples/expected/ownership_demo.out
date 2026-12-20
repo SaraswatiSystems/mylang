@@ -1,0 +1,41 @@
+=== Single Owner ===
+Owner: hello, world
+
+=== Move Semantics ===
+After move: owned data
+Consumed: function food
+
+=== Copy Types ===
+x = 42, y = 42
+flag = true, flag2 = true
+pi = 3.14159, tau = 6.28318
+r1 = hello, r2 = hello
+
+=== Immutable Borrowing ===
+r1: hello, borrowing!
+r2: hello, borrowing!
+r3: hello, borrowing!
+Length: 17
+Still have message: hello, borrowing!
+
+=== Mutable Borrowing ===
+After mutation: hello!
+Immutable again: hello!
+
+=== Scope-Based Lifetimes ===
+Inner ref: 42
+Safe ref: 100
+
+=== Returning Owned Values ===
+Hello, MyLang!
+Borrowed: Hello, MyLang!
+
+=== Passing Strategies ===
+Length by ref: 14
+Still have data: important data
+After mut ref: important data (modified)
+Length by value: 25
+
+=== Struct Ownership ===
+User: Alice (age 30)
+Extracted name: Alice
