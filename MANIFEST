@@ -280,6 +280,7 @@
 2337	examples/tour.rl
 6313	examples/trait_system.rl
 1327	examples/web_server.rl
+454	.gitattributes
 5254	KNOWN_ISSUES.md
 4389	LICENSE.md
 4563	LICENSE-NONCOMMERCIAL.md

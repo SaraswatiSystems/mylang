@@ -1,0 +1,8 @@
+# GitHub reads .rl as Ragel. MyLang is not in GitHub's language list, so these
+# lines keep it from showing a wrong language: .rl files are highlighted as
+# Rust (the closest syntax) and left out of the language statistics, as are
+# the docs, the benchmark sources and the scripts.
+*.rl          linguist-language=Rust linguist-detectable=false
+docs/**       linguist-documentation
+benchmarks/** linguist-vendored
+*.sh          linguist-detectable=false
